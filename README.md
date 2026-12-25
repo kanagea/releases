@@ -1,40 +1,44 @@
 # Kanagea Desktop
 
-Pilih aplikasi dan sistem operasi untuk mengunduh installer. Buka nomor versi untuk melihat catatan rilis dan petunjuk pemasangan.
+Pilih aplikasi dan sistem operasi untuk langsung mengunduh berkasnya. Klik nomor versi untuk melihat petunjuk pemasangan dan checksum SHA-256.
 
-| Aplikasi | Versi | Windows x64 | macOS Apple Silicon |
+| Aplikasi | Versi | Windows x64 | macOS · Apple Silicon |
 | :--- | :--- | :--- | :--- |
-| **Cineva** | [0.2.0](https://github.com/kanagea/releases/releases/tag/cineva-v0.2.0) | [Unduh EXE · 172 MiB](https://github.com/kanagea/releases/releases/download/cineva-v0.2.0/Cineva-0.2.0-Windows-x64-Setup.exe) | [Unduh DMG · 100 MiB](https://github.com/kanagea/releases/releases/download/cineva-v0.2.0/Cineva-0.2.0-macOS-Apple-Silicon.dmg) |
-| **Vectra** | [2.0.1](https://github.com/kanagea/releases/releases/tag/vectra-v2.0.1) | [Unduh EXE · 70 MiB](https://github.com/kanagea/releases/releases/download/vectra-v2.0.1/Vectra-Windows-Setup.exe) | Belum tersedia |
+| **Cineva** | [0.2.0](https://github.com/kanagea/releases/releases/tag/cineva-v0.2.0) | [**Unduh .exe**](https://github.com/kanagea/releases/releases/download/cineva-v0.2.0/Cineva-0.2.0-Windows-x64-Setup.exe) · 172 MiB | [**Unduh .dmg**](https://github.com/kanagea/releases/releases/download/cineva-v0.2.0/Cineva-0.2.0-macOS-Apple-Silicon.dmg) · 100 MiB |
+| **Cliptra** | [1.0.0](https://github.com/kanagea/releases/releases/tag/v1.0.0) | [**Unduh .exe**](https://github.com/kanagea/releases/releases/download/v1.0.0/Cliptra-Windows-x64.exe) · 67 MiB | [**Unduh .dmg**](https://github.com/kanagea/releases/releases/download/v1.0.0/Cliptra-macOS.dmg) · 69 MiB |
+| **Vectra** | [2.0.1](https://github.com/kanagea/releases/releases/tag/vectra-v2.0.1) | [**Unduh .exe**](https://github.com/kanagea/releases/releases/download/vectra-v2.0.1/Vectra-Windows-Setup.exe) · 70 MiB | [**Unduh .dmg**](https://github.com/kanagea/releases/releases/download/vectra-v2.0.1/Vectra-macOS.dmg) · 104 MiB |
 
-## Sebelum memasang
+## Pilih aplikasi
 
-- **Cineva** memerlukan Google Chrome. Gunakan Windows 10/11 x64 dengan Microsoft Edge WebView2 atau macOS 13 ke atas dengan chip Apple Silicon.
-- **Vectra** memerlukan Windows x64, Microsoft Edge WebView2, koneksi internet, dan aktivasi perangkat. Minta kunci akses melalui jalur privat kepada admin Vectra.
+- **Cineva** untuk mencari film, mengelola unduhan dan subtitle, serta membuat video recap. Siapkan Google Chrome. Gunakan Windows 10/11 dengan WebView2 atau macOS 13 ke atas.
+- **Cliptra** untuk mengolah video, menyiapkan metadata, dan menjadwalkan unggahan YouTube Shorts. Versi Mac memerlukan macOS 12 ke atas.
+- **Vectra** untuk mengotomatiskan pengolahan grafis vektor. Siapkan koneksi internet dan kunci akses dari admin untuk aktivasi perangkat. Versi Mac memerlukan macOS 12 ke atas.
 
-Installer Windows belum ditandatangani dengan sertifikat penerbit. Cineva untuk macOS belum dinotarisasi Apple. Cocokkan hasil pemeriksaan SHA-256 dengan nilai di catatan rilis versi yang dipilih.
+## Pemasangan
+
+**Windows** — Jalankan berkas `.exe`. Cliptra bisa langsung dijalankan tanpa instalasi. Jika Cineva atau Vectra memerlukan WebView2, pasang [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+
+**Mac** — Buka berkas `.dmg`, seret aplikasi ke **Applications**, lalu jalankan dari folder tersebut. Semua DMG di atas ditujukan untuk Mac dengan chip Apple Silicon.
 
 <details>
-<summary>Cara memeriksa SHA-256</summary>
+<summary><strong>Cara memeriksa unduhan dengan SHA-256</strong></summary>
 
-Jalankan perintah dari folder unduhan. Ganti nama berkas sesuai installer yang dipilih.
+Buka catatan versi lewat tabel di atas. Jalankan perintah berikut dari folder unduhan dan sesuaikan nama berkasnya. Cocokkan hasilnya dengan SHA-256 untuk berkas yang sama. Jika berbeda, jangan jalankan berkas tersebut.
 
 **Windows · PowerShell**
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Vectra-Windows-Setup.exe
+Get-FileHash -Algorithm SHA256 .\Cliptra-Windows-x64.exe
 ```
 
 **macOS · Terminal**
 
 ```sh
-shasum -a 256 Cineva-0.2.0-macOS-Apple-Silicon.dmg
+shasum -a 256 Cliptra-macOS.dmg
 ```
 
 </details>
 
-## Riwayat versi
+---
 
-[Semua rilis](https://github.com/kanagea/releases/releases) · [Cineva](https://github.com/kanagea/releases/releases?q=cineva) · [Vectra](https://github.com/kanagea/releases/releases?q=vectra)
-
-Setiap aplikasi memiliki urutan versinya sendiri. Gunakan tabel di atas untuk menemukan versi terbaru per aplikasi. Arsip ZIP dan TAR otomatis dari GitHub hanya berisi isi repo unduhan ini.
+[Semua rilis](https://github.com/kanagea/releases/releases) · [Riwayat Cineva](https://github.com/kanagea/releases/releases?q=Cineva) · [Riwayat Cliptra](https://github.com/kanagea/releases/releases?q=Cliptra) · [Riwayat Vectra](https://github.com/kanagea/releases/releases?q=Vectra)
