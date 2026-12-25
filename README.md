@@ -2,17 +2,17 @@
 
 Pilih aplikasi dan sistem operasi untuk mengunduh installer. Buka nomor versi untuk melihat catatan rilis dan petunjuk pemasangan.
 
-| Aplikasi | Versi | Windows x64 | macOS Apple Silicon | SHA-256 |
-| :--- | :--- | :--- | :--- | :--- |
-| **Cineva** | [0.2.0](https://github.com/kanagea/releases/releases/tag/cineva-v0.2.0) | [Unduh EXE · 172 MiB](https://github.com/kanagea/releases/releases/download/cineva-v0.2.0/Cineva-0.2.0-Windows-x64-Setup.exe) | [Unduh DMG · 100 MiB](https://github.com/kanagea/releases/releases/download/cineva-v0.2.0/Cineva-0.2.0-macOS-Apple-Silicon.dmg) | [Checksum](https://github.com/kanagea/releases/releases/download/cineva-v0.2.0/SHA256SUMS.txt) |
-| **Vectra** | [2.0.1](https://github.com/kanagea/releases/releases/tag/vectra-v2.0.1) | [Unduh EXE · 70 MiB](https://github.com/kanagea/releases/releases/download/vectra-v2.0.1/Vectra-Windows-Setup.exe) | Belum tersedia | [Checksum](https://github.com/kanagea/releases/releases/download/vectra-v2.0.1/SHA256SUMS.txt) |
+| Aplikasi | Versi | Windows x64 | macOS Apple Silicon |
+| :--- | :--- | :--- | :--- |
+| **Cineva** | [0.2.0](https://github.com/kanagea/releases/releases/tag/cineva-v0.2.0) | [Unduh EXE · 172 MiB](https://github.com/kanagea/releases/releases/download/cineva-v0.2.0/Cineva-0.2.0-Windows-x64-Setup.exe) | [Unduh DMG · 100 MiB](https://github.com/kanagea/releases/releases/download/cineva-v0.2.0/Cineva-0.2.0-macOS-Apple-Silicon.dmg) |
+| **Vectra** | [2.0.1](https://github.com/kanagea/releases/releases/tag/vectra-v2.0.1) | [Unduh EXE · 70 MiB](https://github.com/kanagea/releases/releases/download/vectra-v2.0.1/Vectra-Windows-Setup.exe) | Belum tersedia |
 
 ## Sebelum memasang
 
 - **Cineva** memerlukan Google Chrome. Gunakan Windows 10/11 x64 dengan Microsoft Edge WebView2 atau macOS 13 ke atas dengan chip Apple Silicon.
 - **Vectra** memerlukan Windows x64, Microsoft Edge WebView2, koneksi internet, dan aktivasi perangkat. Minta kunci akses melalui jalur privat kepada admin Vectra.
 
-Installer Windows belum ditandatangani dengan sertifikat penerbit. Cineva untuk macOS belum dinotarisasi Apple. Cocokkan hasil pemeriksaan SHA-256 dengan berkas checksum untuk versi yang dipilih.
+Installer Windows belum ditandatangani dengan sertifikat penerbit. Cineva untuk macOS belum dinotarisasi Apple. Cocokkan hasil pemeriksaan SHA-256 dengan nilai di catatan rilis versi yang dipilih.
 
 <details>
 <summary>Cara memeriksa SHA-256</summary>
