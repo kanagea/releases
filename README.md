@@ -7,6 +7,7 @@ Pilih aplikasi dan sistem operasi untuk langsung mengunduh berkasnya. Klik nomor
 | **Cineva** | [0.2.0](https://github.com/kanagea/releases/releases/tag/cineva-v0.2.0) | [**Unduh .exe**](https://github.com/kanagea/releases/releases/download/cineva-v0.2.0/Cineva-0.2.0-Windows-x64-Setup.exe) · 172 MiB | [**Unduh .dmg**](https://github.com/kanagea/releases/releases/download/cineva-v0.2.0/Cineva-0.2.0-macOS-Apple-Silicon.dmg) · 100 MiB |
 | **Cliptra** | [1.0.0](https://github.com/kanagea/releases/releases/tag/v1.0.0) | [**Unduh .exe**](https://github.com/kanagea/releases/releases/download/v1.0.0/Cliptra-Windows-x64.exe) · 67 MiB | [**Unduh .dmg**](https://github.com/kanagea/releases/releases/download/v1.0.0/Cliptra-macOS.dmg) · 69 MiB |
 | **Mixora** | [1.2.3](https://github.com/kanagea/releases/releases/tag/mixora-v1.2.3) | Belum tersedia | [**Unduh .dmg**](https://github.com/kanagea/releases/releases/download/mixora-v1.2.3/Mixora-Standalone-arm64.dmg) · 269 MiB |
+| **Mootion** | [0.2.5](https://github.com/kanagea/releases/releases/tag/mootion-v0.2.5) | Belum tersedia | [**Unduh .dmg**](https://github.com/kanagea/releases/releases/download/mootion-v0.2.5/Mootion-Standalone-arm64.dmg) · 536 MiB |
 | **Vectra** | [2.0.1](https://github.com/kanagea/releases/releases/tag/vectra-v2.0.1) | [**Unduh .exe**](https://github.com/kanagea/releases/releases/download/vectra-v2.0.1/Vectra-Windows-Setup.exe) · 70 MiB | [**Unduh .dmg**](https://github.com/kanagea/releases/releases/download/vectra-v2.0.1/Vectra-macOS.dmg) · 104 MiB |
 
 ## Pilih aplikasi
@@ -14,6 +15,7 @@ Pilih aplikasi dan sistem operasi untuk langsung mengunduh berkasnya. Klik nomor
 - **Cineva** untuk mencari film, mengelola unduhan dan subtitle, serta membuat video recap. Siapkan Google Chrome. Gunakan Windows 10/11 dengan WebView2 atau macOS 13 ke atas.
 - **Cliptra** untuk mengolah video, menyiapkan metadata, dan menjadwalkan unggahan YouTube Shorts. Versi Mac memerlukan macOS 12 ke atas.
 - **Mixora** untuk membuat gambar, menyusun storyboard, serta mengedit dan mengekspor audio dan video. Siapkan FFmpeg dan FFprobe untuk render, serta Google Chrome untuk Google Flow dan Gemini Canvas.
+- **Mootion** untuk menganimasikan ilustrasi vektor menjadi video microstock 4K lewat Gemini Canvas Director atau Mootion engine. Sudah menyertakan Python, Chrome, FFmpeg, FFprobe, dan Real-ESRGAN. Versi Mac memerlukan macOS 14 ke atas.
 - **Vectra** untuk mengotomatiskan pengolahan grafis vektor. Siapkan koneksi internet dan kunci akses dari admin untuk aktivasi perangkat. Versi Mac memerlukan macOS 12 ke atas.
 
 ## Pemasangan
@@ -43,4 +45,4 @@ shasum -a 256 Cliptra-macOS.dmg
 
 ---
 
-[Semua rilis](https://github.com/kanagea/releases/releases) · [Riwayat Cineva](https://github.com/kanagea/releases/releases?q=Cineva) · [Riwayat Cliptra](https://github.com/kanagea/releases/releases?q=Cliptra) · [Riwayat Mixora](https://github.com/kanagea/releases/releases?q=Mixora) · [Riwayat Vectra](https://github.com/kanagea/releases/releases?q=Vectra)
+[Semua rilis](https://github.com/kanagea/releases/releases) · [Riwayat Cineva](https://github.com/kanagea/releases/releases?q=Cineva) · [Riwayat Cliptra](https://github.com/kanagea/releases/releases?q=Cliptra) · [Riwayat Mixora](https://github.com/kanagea/releases/releases?q=Mixora) · [Riwayat Mootion](https://github.com/kanagea/releases/releases?q=Mootion) · [Riwayat Vectra](https://github.com/kanagea/releases/releases?q=Vectra)
